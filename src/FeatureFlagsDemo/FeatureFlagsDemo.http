@@ -1,0 +1,6 @@
+@FeatureFlagsDemo_HostAddress = http://localhost:5124
+
+GET {{FeatureFlagsDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
